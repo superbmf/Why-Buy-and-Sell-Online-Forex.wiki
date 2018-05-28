@@ -14,7 +14,7 @@ You can access Forex sites online for like twenty-four hours. In terms of availa
 What if you get to forgo the commission of a trader or an agent involved in Forex transactions? Well, when there is no trader or agent involved naturally you would save a lot of money from buying and selling of Forex. 
 You virtually get to buy and sell the currency online and that too at your own convenience. There is no role-play of a trader in online Forex, so again buying and selling of Forex becomes a hassle-free job. 
 
-**Easy access **
+Easy access 
 Buying and selling of Forex are not only cheap through online options but also easily accessible. You do not have to pay huge commission to buy or sell your currency. Most [online forex](https://www.bookmyforex.com) websites charge a nominal amount for buying and selling of Forex. So, its a much cheaper alternative as compared offline currency exchange programs. 
 The transaction cost is also low as compared to traders. The leverage and liquidity rates are higher in online Forex so that is also an advantage. There is a huge profit margin for Forex trading online unlike manual trading in markets. The deposits and capitals are low so it's easier to initiate the accounts. 
 If you buy and sell Forex online, then you will get dedicated assistance and guidance from the Forex sites. The risk management is less, as the profit is more than a loss. As the rates keep changing according to market fluctuations, there is a choice on the rate that gives you the best possible Forex deal. 
