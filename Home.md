@@ -2,7 +2,7 @@
 You can trade anything online today so why not Forex. So many Forex portals let you buy and sell currency online. In fact, due to the competition, you would be able to get the best rate of exchange for trading. Not only trading, online Forex is also open to [Currency Exchange](https://www.bookmyforex.com/currency-exchange/bangalore/) and remittance to other countries. 
 Online transfers have become simple due to online Forex. There is no need to go to the bank for exchange or selling of currencies. **Online Forex** sites let you trade in Forex from the comfort of your home. It is a very transparent system so you don't have to worry about safety as well. 
 
-**It's more convenient **
+It's more convenient
 Forex trading is more convenient as compared to offline trading options. The investor or a person who would like to trade has to open an account with the Forex site. You just need to follow the rate that is updated on the site. If you have a stable internet connection and knowhow of the exchange rate, buying and selling of currency would be easy for you. 
 BookMyForex lets you buy and sell Forex online. There is no added charge on transactions and you can lock in the exchange rates you like up to three days. You do not have to run to moneychangers and traders for buying and selling of Forex now, simply do it online. 
 
